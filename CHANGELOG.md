@@ -1,5 +1,11 @@
 ## Changelog
 
+### 0.6.4
+
+**Dependency Updates:**
+
+- `compact_str` upgraded from v0.9 to v0.10
+
 ### 0.6.3
 
 **Bugs:**
